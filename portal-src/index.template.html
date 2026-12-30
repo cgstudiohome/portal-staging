@@ -39,61 +39,7 @@
       "email": "info@erpdanisman.com"
     }
     </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "VideoGame",
-      "name": "Marinext 2100",
-      "url": "https://cgstudiohome.com/marinext2100/",
-      "downloadUrl": "https://cgstudiohome.com/indir/",
-      "installUrl": "https://play.google.com/store/apps/details?id=com.cgstudiohome.marinext2100",
-      "softwareVersion": "1.8.28",
-      "image": "https://cgstudiohome.com/assets/promo/marinext-promo-tr.png",
-      "publisher": {
-        "@type": "Organization",
-        "name": "CG Studio Home & Labs",
-        "logo": "https://cgstudiohome.com/assets/cgstudiohome-logo-512.png"
-      },
-      "gamePlatform": ["Android", "Android Foldable", "Android Tablet", "Android TV", "Web Browser"],
-      "genre": ["Action", "2D Platformer", "Arcade"],
-      "operatingSystem": "Android 7.0 - 16, HTML5 Web",
-      "applicationCategory": "Game",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock"
-      },
-      "inLanguage": ["tr", "en", "ko", "ja", "zh", "ru", "es", "fr", "it"]
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "VideoGame",
-      "name": "Folk Games: World Board Hub",
-      "url": "https://cgstudiohome.com/folk-games/",
-      "installUrl": "https://play.google.com/store/apps/details?id=com.cgstudiohome.folkgames",
-      "softwareVersion": "1.0.0",
-      "image": "https://cgstudiohome.com/folk-games/assets/feature.jpg",
-      "publisher": {
-        "@type": "Organization",
-        "name": "CG Studio Home & Labs",
-        "logo": "https://cgstudiohome.com/assets/cgstudiohome-logo-512.png"
-      },
-      "gamePlatform": ["Android"],
-      "genre": ["Board", "Strategy", "Traditional"],
-      "operatingSystem": "Android 8.0+",
-      "applicationCategory": "Game",
-      "offers": {
-        "@type": "Offer",
-        "price": "0",
-        "priceCurrency": "USD",
-        "availability": "https://schema.org/InStock"
-      },
-      "inLanguage": ["tr", "en", "ar"]
-    }
-    </script>
+<!-- PORTAL:GAMES_JSONLD -->
     <style>
         :root {
             --bg-dark: #050711;
@@ -850,6 +796,24 @@
             backdrop-filter: blur(8px);
         }
 
+        .status-beta {
+            background: rgba(56, 189, 248, 0.16);
+            color: #38bdf8;
+            border: 1px solid rgba(56, 189, 248, 0.45);
+        }
+
+        .status-testing {
+            background: rgba(255, 209, 102, 0.16);
+            color: var(--gold);
+            border: 1px solid rgba(255, 209, 102, 0.45);
+        }
+
+        .status-soon {
+            background: rgba(148, 163, 184, 0.16);
+            color: var(--text-muted);
+            border: 1px solid rgba(148, 163, 184, 0.4);
+        }
+
         .genre-tag {
             position: absolute;
             bottom: 12px;
@@ -1451,63 +1415,7 @@
             </div>
         </div>
 
-        <!-- 1. Flagship Live Release: Marinext 2100 -->
-        <div class="game-card featured" style="margin-bottom: 34px;">
-            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); align-items: stretch;">
-                <div class="game-banner" style="height:auto; min-height:230px; background: linear-gradient(135deg, #090d26, #1e1b4b); padding: 24px;" onclick="openAlbum('marinext')">
-                    <img src="assets/icon-192.png" alt="Marinext 2100" style="width: 124px; height: 124px; border-radius: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.65);" onerror="this.src='assets/icon-512.png'">
-                    <span class="status-tag status-live" data-i18n="tagLive">🟢 YAYINDA • OYNANABİLİR</span>
-                    <span class="genre-tag" data-i18n="genreAction">Aksiyon / 2D Platform</span>
-                </div>
-                <div class="game-body">
-                    <h3 class="game-title" style="font-size: 25px;">Marinext 2100 <span style="font-size:14px; color:var(--gold); font-weight:700;">(v1.8.28)</span></h3>
-                    <p class="game-desc" data-i18n="g1Desc">
-                        100 bölüm ana sefer + 50 Öte Evren bölümü, 50 bölüm Trol Modu, 15 aksiyon dünyası, 4 özel yetenek, 11 resmi Google Play Games Başarımı (1.000 XP), katlanabilir telefon (1:1 / 4:3 / 16:10), tablet, 4K Android TV &amp; Telefon Oyun Kolu (<a href="kumanda/" style="color:var(--cyan);">cgstudiohome.com/kumanda</a>) + Bluetooth Gamepad desteği, canlı çoklu cihaz Liderlik Tablosu ve 19 yetenekli kahraman!
-                    </p>
-                    <div class="game-meta" data-i18n="g1Chips">
-                        <span class="meta-chip">📱 Katlanabilir, Tablet, TV &amp; Web</span>
-                        <span class="meta-chip">⚡ 120 FPS</span>
-                        <span class="meta-chip">🎮 Gamepad &amp; Telefon Kolu</span>
-                        <span class="meta-chip">🏆 11 Play Games Başarımı</span>
-                    </div>
-                    <div class="game-actions">
-                        <button class="btn btn-primary" onclick="openGameModal()"><span data-i18n="btnPlayNow">🎮 Sayfa İçinde Oyna</span></button>
-                        <a href="play/" target="_blank" class="btn btn-gold"><span data-i18n="btnCardFull">🚀 Tam Ekran Oyna</span></a>
-                        <a href="marinext2100/" class="btn btn-outline"><span data-i18n="btnGuideHub">📘 Oyun Rehberi</span></a>
-                        <button class="btn btn-outline" onclick="openAlbum('marinext')"><span data-i18n="btnCardAlbum">🖼️ Albüm</span></button>
-                        <button class="btn btn-crimson" onclick="openVideoModal('marinext')"><span data-i18n="btnCardVideo">🎬 Fragman İzle</span></button>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- 1b. New Studio Release: Folk Games: World Board Hub -->
-        <div class="game-card featured" style="margin-bottom: 34px; border-color: rgba(255, 209, 102, 0.42);">
-            <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); align-items: stretch;">
-                <a href="folk-games/" class="game-banner" style="height:auto; min-height:230px; background: linear-gradient(135deg, #1b172c, #3b2416); padding: 24px; text-decoration:none;">
-                    <img src="folk-games/assets/icon.png" alt="Folk Games: World Board Hub" style="width: 124px; height: 124px; border-radius: 24px; box-shadow: 0 10px 30px rgba(0,0,0,0.65); border: 2px solid rgba(255,209,102,0.5);">
-                    <span class="status-tag status-live" data-i18n="tagFolkStatus">🟡 v1.0.0 • DAHİLİ TEST</span>
-                    <span class="genre-tag" data-i18n="genreBoard">Masa Oyunu / Geleneksel</span>
-                </a>
-                <div class="game-body">
-                    <h3 class="game-title" style="font-size: 25px;">Folk Games: World Board Hub <span style="font-size:14px; color:var(--gold); font-weight:700;">(v1.0.0)</span></h3>
-                    <p class="game-desc" data-i18n="fgDesc">
-                        Dünyanın beş köklü geleneksel masa oyunu tek çatıda: Şam Barjis / Peçiç / Pachisi, Maya Puluc (Belize 9 &amp; Q'eqchi' 14), Kore Yut Nori (Dairesel &amp; Kare), Güney Hindistan Ashta Chamma (5×5 &amp; 7×7 Chowka Bhara) ve Oware / Ayo Olopon! Sıcak 2.5D URP salon atmosferi, yöresel kurallar, çevrimiçi 1v1, özel oda ve canlı TR / EN / AR dil desteği.
-                    </p>
-                    <div class="game-meta" data-i18n="fgChips">
-                        <span class="meta-chip">🎲 5 Geleneksel Oyun</span>
-                        <span class="meta-chip">🌍 Yöresel Mat &amp; Kurallar</span>
-                        <span class="meta-chip">🗣️ Canlı TR / EN / AR</span>
-                        <span class="meta-chip">✨ 2.5D URP + SSAO</span>
-                    </div>
-                    <div class="game-actions">
-                        <a href="folk-games/" class="btn btn-gold"><span data-i18n="btnFolkHub">🎲 Tanıtım &amp; Oyunlar</span></a>
-                        <a href="folk-games/privacy-policy.html" class="btn btn-outline"><span data-i18n="btnFolkPrivacy">🔒 Gizlilik Politikası</span></a>
-                        <a href="folk-games/account-deletion.html" class="btn btn-outline"><span data-i18n="btnFolkDelete">🗑️ Veri Silme</span></a>
-                    </div>
-                </div>
-            </div>
-        </div>
+<!-- PORTAL:GAME_CARDS -->
 
         <!-- 2. Marinext 2100 Bilgi, Rehber & Geliştirici Günlüğü -->
         <div class="section-header" style="margin-top: 12px; margin-bottom: 18px;">
@@ -1546,7 +1454,7 @@
             <a href="release-notes.html" class="feature-box" style="text-decoration:none; display:block; border-color: rgba(255,42,133,0.28);">
                 <div class="feature-icon">📋</div>
                 <h3 data-i18n="gd6Title">Resmi Sürüm Notları (Changelog)</h3>
-                <p data-i18n="gd6Desc">v1.0 lansmanından v1.8.28 Hassas TV Kumandası, Evrensel Gamepad, Çift Zıplama Rehberi &amp; Kusursuz TV Menüleri Güncellemesine kadar tüm yeniliklerin oyuncu odaklı kronolojisi.</p>
+                <p data-i18n="gd6Desc">v1.0 lansmanından en güncel sürüme kadar tüm yeniliklerin ve iyileştirmelerin oyuncu odaklı kronolojisi.</p>
             </a>
         </div>
 
@@ -2265,7 +2173,7 @@
                 gd5Title: "Sık Sorulan Sorular (SSS)",
                 gd5Desc: "Çevrimdışı oynama, Google Drive bulut kayıt transferi, portal kilidi çözümü, performans ve oyuncu dostu reklam politikamız.",
                 gd6Title: "Resmi Sürüm Notları (Changelog)",
-                gd6Desc: "v1.0 lansmanından v1.8.28 Hassas TV Kumandası, Evrensel Gamepad, Çift Zıplama Rehberi & Kusursuz TV Menüleri Güncellemesine kadar tüm yeniliklerin oyuncu odaklı kronolojisi.",
+                gd6Desc: "v1.0 lansmanından en güncel sürüme kadar tüm yeniliklerin ve iyileştirmelerin oyuncu odaklı kronolojisi.",
                 labsTitle: "🧪 CG Labs — Ar-Ge & Gelecek Konsept Yol Haritası",
                 labsSub: "Stüdyomuzda fikir ve erken prototip aşamasında değerlendirilen yeni tür deneyimleri (henüz indirmeye açık değildir).",
                 filterAll: "Tümü (5)",
@@ -2287,10 +2195,7 @@
                 btnCardAlbum: "🖼️ Albüm",
                 btnCardVideo: "🎬 Fragman İzle",
                 navFolkGames: "Folk Games",
-                tagFolkStatus: "🟡 v1.0.0 • DAHİLİ TEST",
                 genreBoard: "Masa Oyunu / Geleneksel",
-                fgDesc: "Dünyanın beş köklü geleneksel masa oyunu tek çatıda: Şam Barjis / Peçiç / Pachisi, Maya Puluc (Belize 9 & Q'eqchi' 14), Kore Yut Nori (Dairesel & Kare), Güney Hindistan Ashta Chamma (5×5 & 7×7 Chowka Bhara) ve Oware / Ayo Olopon! Sıcak 2.5D URP salon atmosferi, yöresel kurallar, çevrimiçi 1v1, özel oda ve canlı TR / EN / AR dil desteği.",
-                fgChips: '<span class="meta-chip">🎲 5 Geleneksel Oyun</span><span class="meta-chip">🌍 Yöresel Mat &amp; Kurallar</span><span class="meta-chip">🗣️ Canlı TR / EN / AR</span><span class="meta-chip">✨ 2.5D URP + SSAO</span>',
                 btnFolkHub: "🎲 Tanıtım & Oyunlar",
                 btnFolkPrivacy: "🔒 Gizlilik Politikası",
                 btnFolkDelete: "🗑️ Veri Silme",
@@ -2426,7 +2331,7 @@
                 gd5Title: "Frequently Asked Questions (FAQ)",
                 gd5Desc: "Offline playability, Google Drive cloud save migration, portal quota locks, 120 Hz physics, and our player-first ad promise.",
                 gd6Title: "Official Release Notes (Changelog)",
-                gd6Desc: "Complete player-focused update chronicle from v1.0 launch to v1.8.28 Precision TV Remote, Universal Gamepad, Double-Jump Guide & Clean TV Menus Update.",
+                gd6Desc: "Complete player-focused update chronicle from v1.0 launch to the latest release.",
                 labsTitle: "🧪 CG Labs — R&D & Future Concept Roadmap",
                 labsSub: "Early genre experiments and prototypes explored inside our lab (concept-stage only, not yet open for download).",
                 filterAll: "All (5)",
@@ -2448,10 +2353,7 @@
                 btnCardAlbum: "🖼️ Album",
                 btnCardVideo: "🎬 Watch Trailer",
                 navFolkGames: "Folk Games",
-                tagFolkStatus: "🟡 v1.0.0 • INTERNAL TEST",
                 genreBoard: "Board Game / Traditional",
-                fgDesc: "Five authentic traditional world board games in one hub: Damascus Barjis / Peçiç / Pachisi, Maya Puluc (Belize 9 & Q'eqchi' 14), Korean Yut Nori (Circular & Square), South Indian Ashta Chamma (5×5 & 7×7 Chowka Bhara), and Oware / Ayo Olopon! Sunlit 2.5D URP tabletop salon with regional rules, online 1v1, private rooms, and live TR / EN / AR.",
-                fgChips: '<span class="meta-chip">🎲 5 Classic Games</span><span class="meta-chip">🌍 Regional Boards &amp; Rules</span><span class="meta-chip">🗣️ Live TR / EN / AR</span><span class="meta-chip">✨ 2.5D URP + SSAO</span>',
                 btnFolkHub: "🎲 Showcase & Games",
                 btnFolkPrivacy: "🔒 Privacy Policy",
                 btnFolkDelete: "🗑️ Data Deletion",
@@ -2539,6 +2441,11 @@
                         el.textContent = dict[k];
                     }
                 }
+            });
+
+            // Sync build-time injected game cards without overwriting versions/languages
+            document.querySelectorAll('[data-tr][data-en]').forEach(el => {
+                el.textContent = el.getAttribute(currentLang === 'en' ? 'data-en' : 'data-tr');
             });
 
             // Preserve selected family photo caption in active language
